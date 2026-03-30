@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMDb Redesign concept</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+<header class="navigation_bar">
+    <div class="logo">
+        <img src="IMDB.png" alt="Logo" width="80">
+    </div>
+
+
+    <div class="search_bar">
+        <input type="text" id="movieSearch" placeholder="Search... ">
+
+
+        <button id="searchButton" class="SearchBarButton">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+        </button>
+    </div>
+ 
+    <div id="searchStatus">Awaiting input...</div>
+</header>
+
+<script src="script.js"></script>
+
+<main>
+    <section class="cinamaticContainer">
+        <canvas id="cinamatic-canvas" class="cinamaticCanvas"></canvas>
+
+        <div class="cinamaticOverlay">
+            <div class="cinamaticContentWrapper">
+                <div class="cinamaticText">
+                <span class="imdbRating">★9.5</span>
+                <h1>Movie</h1>
+                <p>The new look of the worlds greatest hero.</p>
+                <button class="btn_play">Watch Now</button>
+            </div>
+
+            <div class="cinamaticImage">
+                <img src="movieimg.jpg" alt= "moviePoster">
+            </div>
+        </div>
+    </div>
+</section>
+
+        <section class="trendingNow">
+            <h2 class ="sectionTitle">Trending Now</h2>
+            <div class="movieGrid">
+                <div class="movieCard">
+                    <img src="lastlight.png" alt ="poster">
+                    <div class="cardInfo">
+                        <p>★9.4</p>
+                        <h3>Last Light</h3>
+                    </div>
+                </div>
+                <div class="movieCard">
+                    <img src="IronOrbit.png" alt ="poster">
+                    <div class="cardInfo">
+                        <p>★8.2</p>
+                        <h3>The Iron Orbit</h3>
+                    </div>
+                </div>
+                <div class="movieCard">
+                    <img src="house.png" alt ="poster">
+                    <div class="cardInfo">
+                        <p>★9.1</p>
+                        <h3>The House That Remembers</h3>
+                    </div>
+                </div>
+                <div class="movieCard">
+                    <img src="soul.png" alt ="poster">
+                    <div class="cardInfo">
+                        <p>★9.5</p>
+                        <h3>Soul Reaver</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="watchlistSection" style="padding: 40px;">
+            <div class="sectionHeader">
+                <div style="width: 4px; height: 28px; background-color: #f5c518; border-radius: 2px;"></div>
+                <h2 class="sectionTitle">My Watchlist</h2>
+            </div>
+            <div id="watchlistItems" class="movieRow">
+                </div>
+       
+        </section>
+
+        <section class ="celebSection">
+            <div class="sectionHeader">
+                <h2 class="sectionTitle"> Popular celebrities this Month</h2>
+                <span class="chevronIcon">›</span>
+            </div>
+            <div class="celebRow">
+                <div class="celebCard">
+                    <div class="celebImage">
+                        <img src="Eric.jpg" alt="Eric">
+                        <div class="wishlist"> 
+                        </div>
+                    </div>
+                    <div class="celebInfo">
+                        <p class="celebRank"> 4 <span class="trendUp"> (60, 000)</span></p>
+                        <h4 class="celebName">Eric Hunt</h4>
+                    </div>
+                </div>
+
+                <div class="celebCard">
+                    <div class="celebImage">
+                        <img src="brad.jpg" alt="bradPitt">
+                        <div class="wishlist">
+                        </div>
+                    </div>
+                    <div class="celebInfo">
+                        <p class="celebRank">7 <span class="trendUp"> (88, 600)</span></p>
+                        <h4 class="celebName">Brad James</h4>
+                    </div>
+                </div>
+
+                <div class="celebCard">
+                    <div class="celebImage">
+                        <img src="grace.jpg" alt="grace">
+                        <div class="wishlist">
+                        </div>
+                    </div>
+                    <div class="celebInfo">
+                        <p class="celebRank">8 <span class="trendUp"> (85, 900)</span></p>
+                        <h4 class="celebName">Grace Jordan </h4>
+                    </div>
+                </div>
+
+                <div class="celebCard">
+                    <div class="celebImage">
+                        <img src="david.png" alt="david">
+                        <div class="wishlist">
+                            
+                        </div>
+                    </div>
+                    <div class="celebInfo">
+                        <p class="celebRank">12 <span class="trendUp"> (76, 000)</span></p>
+                        <h4 class="celebName">David Jones</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="genreSection">
+            <h2 class="sectionTitle">Browse by Genre</h2>
+            <div class="genreGrid">
+                <div class="genreChose">Action</div>
+                <div class="genreChose">Sci-Fi</div>
+                <div class="genreChose">Horror</div>
+                <div class="genreChose">Romance</div>
+                <div class="genreChose">Animation</div>
+                <div class="genreChose">Documentry</div>
+                <div class="genreChose">Comedy</div>
+            </div>
+        </section>
+
+        <section class="newsSection">
+            <h2 class="sectionTitle">Editors Picks & News</h2>
+            <div class="newsGrid">
+                <div class="newsCard">
+                    <img src="IronOrbit.png" alt="news" class="newsImage">
+                    <div class="newsOverlay">
+                        <span class="newsTag">Exclusive</span>
+                        <h3>The Future of Sci-Fi: Directing 'The Iron Orbit'</h3>
+                        <p>An inside look at the years most ambitious space movie</p>
+                    </div>
+                </div>
+                    
+                <div class="newsCard">
+                    <img src="house.png" alt="news" class="newsImage">
+                    <div class="newsOverlay">
+                        <span class="newsTag">Interview</span>
+                        <h3>Haunting Memories: A chat with the cast</h3>
+                        <p>The stars of 'The House That Remembers' discuss their roles and their mysterious experinces on set.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="movieModal" class="modal">
+        <div class="modalContent">
+            <span class="closeModal">&times;</span>
+            <div id="modalDetails"></div>
+        </div>
+    </div>
+
+</body>
+<footer class="pageFooter">
+    <div class="footerContent">
+        <div class="footerLogo">
+            <img src="imdb.png"alt="Logo" width="60">
+        </div>
+        <div class="footerLinks">
+            <div class="footerInfo">
+                <h4>Press Room</h4>
+                <a href="#">Advertising</a>
+                <a href="#">Jobs</a>
+                <a href="#">Conditions of Use</a>
+            </div>
+            <div class="footerInfo">
+                <h4>Help</h4>
+                <a href="#">Help Center</a>
+                <a href="#">Contributor Zone</a>
+                <a href="#">Polls</a>
+            </div>
+        </div>
+        <div class="footerMedia">
+            <h4>Follow IMDb on social media</h4>
+        </div>
+    </div>
+    <div class="footerEnd">
+        <p>&copy; 1990-2024 by IMDb.com, Inc. Redesign Concept</p>
+    </div>
+</footer>
+
+</html>
